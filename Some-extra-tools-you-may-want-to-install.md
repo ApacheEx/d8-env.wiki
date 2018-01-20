@@ -1,0 +1,5 @@
+* [Dreditor](https://dreditor.github.io) is optional but highly recommended. It's a browser plugin for Firefox and Chrome, that makes working on Drupal.org more enjoyable, easier, and faster. (Useful [video](https://drupalize.me/videos/installing-and-using-dreditor))
+* [Docksal](https://docksal.io) is a tool for defining and managing development environments. It brings together common tools, minimizes configuration, and ensures environment consistency throughout your continuous integration workflow.
+* [PhpStorm](https://www.jetbrains.com/phpstorm) is a perfect PHP IDE for working with Symfony, Drupal, WordPress, Zend Framework, Laravel, Magento, Joomla!, CakePHP, Yii, and other frameworks.
+* [PHP_CodeSniffer](https://github.com/squizlabs/PHP_CodeSniffer) is a library that tokenises PHP, JavaScript and CSS files and detects violations of a defined set of coding standards. (check out how to [install](https://www.drupal.org/node/1419988))
+* [Drupal Console](https://drupalconsole.com) is a Drupal CLI tool to generate boilerplate code, interact with and debug Drupal.
