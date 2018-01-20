@@ -1,0 +1,7 @@
+* [Status settings of issues](https://www.drupal.org/node/156119)
+* [Setting up a test environment to review patches](https://www.drupal.org/dev-env)
+* [Creating an interdiff](https://www.drupal.org/documentation/git/interdiff)
+* [Applying patches](https://www.drupal.org/patch/apply)
+* [Reviewing patches](https://www.drupal.org/patch/review)
+* [Making a Drupal patch with Git](https://www.drupal.org/node/707484)
+* [Coding standards](https://www.drupal.org/docs/develop/standards/coding-standards)
